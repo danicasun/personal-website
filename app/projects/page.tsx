@@ -50,7 +50,7 @@ export default function Projects() {
   ]
 
   return (
-    <div className="min-h-screen bg-white text-green-800">
+    <div className="min-h-screen bg-white text-[#102A43]">
       <Navigation isHomePage={false} />
 
       <div className="container mx-auto px-8 py-16">
@@ -62,9 +62,9 @@ export default function Projects() {
             {projects.map((project) => (
               <div
                 key={project.title}
-                className="border-b border-green-100 pb-8 last:border-b-0"
+                className="border-b border-[#D9E2EC] pb-8 last:border-b-0"
               >
-                <h3 className="text-2xl font-medium mb-4 leading-tight text-green-800">
+                <h3 className="text-2xl font-medium mb-4 leading-tight text-[#102A43]">
                   {project.title}
                 </h3>
                 
@@ -77,7 +77,7 @@ export default function Projects() {
                   {project.tags.map((tag) => (
                     <span
                       key={tag}
-                      className="px-3 py-1 bg-green-50 text-green-700 text-sm rounded-full border border-green-200"
+                      className="px-3 py-1 bg-[#EFF4F8] text-[#1E3A5F] text-sm rounded-full border border-green-200"
                     >
                       {tag}
                     </span>
@@ -90,7 +90,7 @@ export default function Projects() {
                     href={project.link}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-block text-[#82B590] hover:text-green-600 transition-colors duration-300 underline decoration-2 underline-offset-4 hover:decoration-green-600 text-lg"
+                    className="inline-block text-[#1E3A5F] hover:text-[#274C77] transition-colors duration-300 underline decoration-2 underline-offset-4 hover:decoration-[#274C77] text-lg"
                   >
                     {project.linkText} →
                   </a>
