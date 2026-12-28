@@ -83,13 +83,13 @@ export const metadata: Metadata = {
   },
   icons: {
     icon: [
-      { url: '/favicon.ico', type: 'image/x-icon' },
-      { url: '/favicon.ico', sizes: '32x32', type: 'image/x-icon' },
-      { url: '/favicon.ico', sizes: '16x16', type: 'image/x-icon' },
+      { url: '/favicon.svg', type: 'image/x-icon' },
+      { url: '/favicon.svg', sizes: '32x32', type: 'image/x-icon' },
+      { url: '/favicon.svg', sizes: '16x16', type: 'image/x-icon' },
     ],
-    shortcut: '/favicon.ico',
+    shortcut: '/favicon.svg',
     apple: [
-      { url: '/favicon.ico', sizes: '180x180', type: 'image/x-icon' },
+      { url: '/favicon.svg', sizes: '180x180', type: 'image/x-icon' },
     ],
   },
   verification: {
@@ -105,10 +105,10 @@ export default function RootLayout({
   return (
     <html lang="en">
       <head>
-        <link rel="icon" type="image/png" sizes="32x32" href="/d-logo.png?v=3" />
-        <link rel="icon" type="image/png" sizes="16x16" href="/d-logo.png?v=3" />
-        <link rel="shortcut icon" href="/d-logo.png?v=3" />
-        <link rel="apple-touch-icon" href="/d-logo.png?v=3" />
+        <link rel="icon" type="image/png" sizes="32x32" href="/favicon.svg" />
+        <link rel="icon" type="image/png" sizes="16x16" href="/favicon.svg" />
+        <link rel="shortcut icon" href="/favicon.svg" />
+        <link rel="apple-touch-icon" href="/favicon.svg" />
         
         {/* Structured Data for SEO */}
         <script
