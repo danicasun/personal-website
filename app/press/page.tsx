@@ -69,7 +69,7 @@ export default function Press() {
   ]
 
   return (
-    <div className="min-h-screen bg-white text-green-800">
+    <div className="min-h-screen bg-white text-[#102A43]">
       <Navigation isHomePage={false} />
 
       <div className="container mx-auto px-8 py-16">
@@ -81,20 +81,20 @@ export default function Press() {
             {pressItems.map((item) => (
               <div
                 key={item.title}
-                className="border-b border-green-100 pb-8 last:border-b-0"
+                className="border-b border-[#D9E2EC] pb-8 last:border-b-0"
               >
                 <div className="mb-4">
                   <div className="flex items-center gap-2 mb-3 text-sm text-gray-600">
                     <span>{item.date}</span>
                     <span className="text-gray-400">•</span>
-                    <span className="text-[#82B590] font-medium">{item.source}</span>
+                    <span className="text-[#1E3A5F] font-medium">{item.source}</span>
                   </div>
-                  <h3 className="text-2xl font-medium mb-4 leading-tight text-green-800">
+                  <h3 className="text-2xl font-medium mb-4 leading-tight text-[#102A43]">
                     <a
                       href={item.link}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="hover:text-[#82B590] transition-colors duration-300"
+                      className="hover:text-[#1E3A5F] transition-colors duration-300"
                     >
                       {item.title}
                     </a>
@@ -109,7 +109,7 @@ export default function Press() {
                   href={item.link}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-block text-[#82B590] hover:text-green-600 transition-colors duration-300 underline decoration-2 underline-offset-4 hover:decoration-green-600 text-lg"
+                  className="inline-block text-[#1E3A5F] hover:text-[#274C77] transition-colors duration-300 underline decoration-2 underline-offset-4 hover:decoration-[#274C77] text-lg"
                 >
                   {item.linkText} →
                 </a>
@@ -117,7 +117,7 @@ export default function Press() {
             ))}
 
             {/* Additional Coverage Note */}
-            <div className="pt-8 border-t border-green-100">
+            <div className="pt-8 border-t border-[#D9E2EC]">
               <p className="text-gray-600 text-sm italic text-center">
                 Not Linked: NBC Chicago News Segment, NPR Chicago Radio Interviews, the Daily Northwestern Article, the
                 Chicago Sun-Times Article, and more.
