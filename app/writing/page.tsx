@@ -11,7 +11,7 @@ export default function Writing() {
   ]
 
   return (
-    <div className="min-h-screen bg-white text-green-800">
+    <div className="min-h-screen bg-white text-[#102A43]">
       <Navigation isHomePage={false} />
 
       <div className="container mx-auto px-8 py-16">
@@ -20,15 +20,15 @@ export default function Writing() {
 
           <div className="space-y-8">
             {articles.map((article) => (
-              <article key={article.title} className="border-b border-green-100 pb-8 last:border-b-0">
+              <article key={article.title} className="border-b border-[#D9E2EC] pb-8 last:border-b-0">
                 <div className="flex items-center gap-4 mb-4 text-sm text-gray-600">
                   <span>{article.date}</span>
                   <span className="text-gray-400">•</span>
                   <span>{article.readTime}</span>
                 </div>
                 
-                <h3 className="text-2xl font-medium mb-4 text-green-800">
-                  <a href="#" className="hover:text-[#82B590] transition-colors duration-300">
+                <h3 className="text-2xl font-medium mb-4 text-[#102A43]">
+                  <a href="#" className="hover:text-[#1E3A5F] transition-colors duration-300">
                     {article.title}
                   </a>
                 </h3>
@@ -38,7 +38,7 @@ export default function Writing() {
                 </p>
                 
                 <div className="flex items-center justify-between">
-                  <a href="#" className="text-[#82B590] hover:text-green-600 transition-colors duration-300 underline decoration-2 underline-offset-4 hover:decoration-green-600 text-lg">
+                  <a href="#" className="text-[#1E3A5F] hover:text-[#274C77] transition-colors duration-300 underline decoration-2 underline-offset-4 hover:decoration-[#274C77] text-lg">
                     Coming Soon →
                   </a>
                 </div>
@@ -46,14 +46,14 @@ export default function Writing() {
             ))}
 
             {/* Substack Subscription */}
-            <div className="pt-8 border-t border-green-100">
+            <div className="pt-8 border-t border-[#D9E2EC]">
               <p className="text-lg leading-8 text-gray-700">
                 Subscribe to my newsletter on{" "}
                 <a
                   href="https://substack.com/@danicasun/notes?utm_campaign=profile&utm_medium=profile-page"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="text-[#82B590] hover:text-green-600 transition-colors duration-300 underline decoration-2 underline-offset-4 hover:decoration-green-600"
+                  className="text-[#1E3A5F] hover:text-[#274C77] transition-colors duration-300 underline decoration-2 underline-offset-4 hover:decoration-[#274C77]"
                 >
                   Substack
                 </a>{" "}
