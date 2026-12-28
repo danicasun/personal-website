@@ -11,7 +11,7 @@ export default function Home() {
           {/* Text content */}
           <div className="space-y-6">
             <h1 className="text-6xl mb-8 lg:text-9xl text-left font-light animate-fade-in-up">
-              Danica Sun
+              About
             </h1>
 
             <div className="space-y-5 text-lg leading-8">
