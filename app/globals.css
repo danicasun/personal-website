@@ -183,12 +183,12 @@ a {
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #82B590;
+  background: #102A43;
   border-radius: 4px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: #6b8c75;
+  background: #274C77;
 }
 
 /* Favicon Transparency Fix */
