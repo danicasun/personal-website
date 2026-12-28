@@ -12,6 +12,7 @@ export default function Navigation({ isHomePage = false }: NavigationProps) {
   const pathname = usePathname()
 
   const navItems = [
+    { name: "About", href: "/about" },
     { name: "Projects", href: "/projects" },
     { name: "Writing", href: "/writing" },
     { name: "Press", href: "/press" },
@@ -26,7 +27,7 @@ export default function Navigation({ isHomePage = false }: NavigationProps) {
             <Link
               key={item.name}
               href={item.href}
-              className="text-green-800 hover:text-[#82B590] transition-colors duration-300 text-lg font-medium"
+              className="text-[#102A43] hover:text-[#1E3A5F] transition-colors duration-300 text-lg font-medium"
             >
               {item.name}
             </Link>
@@ -38,12 +39,12 @@ export default function Navigation({ isHomePage = false }: NavigationProps) {
 
   // Other pages navigation - header without border
   return (
-    <nav className="w-full bg-white/95 backdrop-blur-sm sticky top-0 z-50 border-b border-[#82B590]/20">
+    <nav className="w-full bg-white/95 backdrop-blur-sm sticky top-0 z-50 border-b border-[#102A43]/20">
       <div className="container mx-auto px-8 py-6">
         <div className="flex items-center justify-between">
           {/* Left side - Danica Sun title with social icons */}
           <div className="flex items-center gap-4">
-            <Link href="/" className="text-green-800 hover:text-[#82B590] transition-all duration-500 ease-in-out">
+            <Link href="/" className="text-[#102A43] hover:text-[#1E3A5F] transition-all duration-500 ease-in-out">
               <h1 className="text-2xl font-light transform transition-all duration-500 ease-in-out hover:scale-105">
                 Danica Sun
               </h1>
@@ -55,14 +56,14 @@ export default function Navigation({ isHomePage = false }: NavigationProps) {
                 href="https://www.linkedin.com/in/danica-sun-72a8b522a/"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-green-800 hover:text-[#82B590] transition-colors duration-300 p-2 hover:bg-green-50 rounded-full"
+                className="text-[#102A43] hover:text-[#1E3A5F] transition-colors duration-300 p-2 hover:bg-[#EFF4F8] rounded-full"
                 aria-label="LinkedIn Profile"
               >
                 <Linkedin size={20} />
               </a>
               <a
                 href="mailto:danisun@stanford.edu"
-                className="text-green-800 hover:text-[#82B590] transition-colors duration-300 p-2 hover:bg-green-50 rounded-full"
+                className="text-[#102A43] hover:text-[#1E3A5F] transition-colors duration-300 p-2 hover:bg-[#EFF4F8] rounded-full"
                 aria-label="Email Danica"
               >
                 <Mail size={20} />
@@ -78,8 +79,8 @@ export default function Navigation({ isHomePage = false }: NavigationProps) {
                 href={item.href}
                 className={`transition-all duration-300 text-lg font-medium px-3 py-2 rounded-lg ${
                   pathname === item.href 
-                    ? "text-[#82B590] bg-green-50" 
-                    : "text-green-800 hover:text-[#82B590] hover:bg-green-50"
+                    ? "text-[#1E3A5F] bg-[#EFF4F8]" 
+                    : "text-[#102A43] hover:text-[#1E3A5F] hover:bg-[#EFF4F8]"
                 }`}
               >
                 {item.name}
