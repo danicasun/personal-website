@@ -6,7 +6,6 @@ export default function Writing() {
       title: "Abundance Is a Network Problem",
       excerpt: "A memo from Stanford Venture Fund on how networks shape abundance.",
       date: "Stanford Venture Fund",
-      readTime: "Memo"
     }
   ]
 
@@ -24,7 +23,6 @@ export default function Writing() {
                 <div className="flex items-center gap-4 mb-4 text-sm text-gray-600">
                   <span>{article.date}</span>
                   <span className="text-gray-400">•</span>
-                  <span>{article.readTime}</span>
                 </div>
                 
                 <h3 className="text-2xl font-medium mb-4 text-[#102A43]">
@@ -39,7 +37,7 @@ export default function Writing() {
                 
                 <div className="flex items-center justify-between">
                   <a href="https://svfund.stanford.edu/memos/abundance-is-a-network-problem/" target="_blank" rel="noopener noreferrer" className="text-[#1E3A5F] hover:text-[#274C77] transition-colors duration-300 underline decoration-2 underline-offset-4 hover:decoration-[#274C77] text-lg">
-                    Read memo →
+                    Read →
                   </a>
                 </div>
               </article>
