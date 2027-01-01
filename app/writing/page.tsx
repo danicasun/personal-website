@@ -4,8 +4,6 @@ export default function Writing() {
   const articles = [
     {
       title: "Abundance Is a Network Problem",
-      excerpt: "A memo from Stanford Venture Fund on how networks shape abundance.",
-      date: "Stanford Venture Fund",
     }
   ]
 
