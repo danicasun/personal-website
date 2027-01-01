@@ -25,9 +25,6 @@ export default function Writing() {
                   </a>
                 </h3>
                 
-                <p className="text-lg leading-8 text-gray-700 mb-6">
-                  {article.excerpt}
-                </p>
                 
                 <div className="flex items-center justify-between">
                   <a href="https://svfund.stanford.edu/memos/abundance-is-a-network-problem/" target="_blank" rel="noopener noreferrer" className="text-[#1E3A5F] hover:text-[#274C77] transition-colors duration-300 underline decoration-2 underline-offset-4 hover:decoration-[#274C77] text-lg">
