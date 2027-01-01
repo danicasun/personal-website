@@ -21,10 +21,6 @@ export default function Projects() {
     {
       title: "EcoSort",
       description: "An app that uses image recognition to identify whether an item should be composted, recycled, or belongs in the landfill, tackling the expensive and harmful issue of compost contamination.",    },
-    {
-      title: "Stanford Course Semantic Search Engine",
-      description: "Advanced search engine implementation using semantic analysis to improve course discovery and matching for Stanford University courses.",
-    }
   ]
 
   return (
