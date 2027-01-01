@@ -3,10 +3,10 @@ import Navigation from "@/components/navigation"
 export default function Writing() {
   const articles = [
     {
-      title: "Why the Most Powerful Climate Startups Don't Look Like Climate Startups",
-      excerpt: "Many climate startups pitch themselves on impact. 'We'll cut emissions.' 'We'll save the planet.' The problem? That's not why most people, or companies, change their behavior. Impact never has and never will be the strongest motivator for the scale of change we need.",
-      date: "August 2025",
-      readTime: "5 min read"
+      title: "Abundance Is a Network Problem",
+      excerpt: "A memo from Stanford Venture Fund on how networks shape abundance.",
+      date: "Stanford Venture Fund",
+      readTime: "Memo"
     }
   ]
 
@@ -28,7 +28,7 @@ export default function Writing() {
                 </div>
                 
                 <h3 className="text-2xl font-medium mb-4 text-[#102A43]">
-                  <a href="#" className="hover:text-[#1E3A5F] transition-colors duration-300">
+                  <a href="https://svfund.stanford.edu/memos/abundance-is-a-network-problem/" target="_blank" rel="noopener noreferrer" className="hover:text-[#1E3A5F] transition-colors duration-300">
                     {article.title}
                   </a>
                 </h3>
@@ -38,8 +38,8 @@ export default function Writing() {
                 </p>
                 
                 <div className="flex items-center justify-between">
-                  <a href="#" className="text-[#1E3A5F] hover:text-[#274C77] transition-colors duration-300 underline decoration-2 underline-offset-4 hover:decoration-[#274C77] text-lg">
-                    Coming Soon →
+                  <a href="https://svfund.stanford.edu/memos/abundance-is-a-network-problem/" target="_blank" rel="noopener noreferrer" className="text-[#1E3A5F] hover:text-[#274C77] transition-colors duration-300 underline decoration-2 underline-offset-4 hover:decoration-[#274C77] text-lg">
+                    Read memo →
                   </a>
                 </div>
               </article>
