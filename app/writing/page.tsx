@@ -18,10 +18,6 @@ export default function Writing() {
           <div className="space-y-8">
             {articles.map((article) => (
               <article key={article.title} className="border-b border-[#D9E2EC] pb-8 last:border-b-0">
-                <div className="flex items-center gap-4 mb-4 text-sm text-gray-600">
-                  <span>{article.date}</span>
-                  <span className="text-gray-400">•</span>
-                </div>
                 
                 <h3 className="text-2xl font-medium mb-4 text-[#102A43]">
                   <a href="https://svfund.stanford.edu/memos/abundance-is-a-network-problem/" target="_blank" rel="noopener noreferrer" className="hover:text-[#1E3A5F] transition-colors duration-300">
